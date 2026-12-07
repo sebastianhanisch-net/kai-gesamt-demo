@@ -403,10 +403,10 @@ def test_zweitumsetzung_und_abschaltungen_stehen_in_den_berichten(text):
 
 # ------------------------------------------------------------------ Texte, die eingeschränkt sind
 
-def test_readme_nennt_das_repository_ohne_link_und_ohne_live_adresse(text):
-    da(text, "`github.com/sebastianhanisch-net/kai-gesamt-demo` ist angelegt", "die App ist noch nicht deployt")
+def test_readme_nennt_das_repository_ohne_link_und_die_live_adresse(text):
+    da(text, "`github.com/sebastianhanisch-net/kai-gesamt-demo`", "Die Demo ist deployt")
     assert "https://github.com/sebastianhanisch-net/kai-gesamt-demo" not in text
-    assert "sebastianhanisch-kai-gesamt-demo.streamlit.app" not in text and "Live ausprobieren" not in text
+    assert "[→ Demo live ausprobieren](https://sebastianhanisch-kai-gesamt-demo.streamlit.app/)" in text
     for name in ("entkopplung", "zuteilung", "vorab", "ladefolge", "schiff-lkw", "lager", "zug"):
         assert "https://sebastianhanisch-kai-%s-demo.streamlit.app/" % name in text, name
 
