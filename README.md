@@ -1,6 +1,6 @@
 # Alles zusammen: Lager, Lkw und Zug am selben Kran – Streamlit-Demo
 
-**Stand:** Die Demo ist lokal gebaut; das Repository `github.com/sebastianhanisch-net/kai-gesamt-demo` ist noch nicht angelegt, und die App ist noch nicht deployt (daher kein Link auf eine Live-Demo).
+**Stand:** Die Demo ist lokal gebaut; das Repository `github.com/sebastianhanisch-net/kai-gesamt-demo` ist angelegt (öffentlich, 2026-12-07), die App ist noch nicht deployt (daher kein Link auf eine Live-Demo).
 
 Achtes Stück der Reihe zum Containerterminal, nach [Wie viele Fahrzeuge braucht eine Brücke?](https://sebastianhanisch-kai-entkopplung-demo.streamlit.app/),
 [Zählen oder rechnen](https://sebastianhanisch-kai-zuteilung-demo.streamlit.app/), [Vorab auslagern](https://sebastianhanisch-kai-vorab-demo.streamlit.app/),
@@ -137,7 +137,7 @@ Die Aussagen dieser README und der Seite sind in `tests/test_claims.py` und `tes
 | 6 012 Läufe der Zweitumsetzung (davon 207 verklemmt), 1 500 Konfigurationen je Abschaltung, 2 592 Läufe der Suche nach Verklemmung | `test_zweitumsetzung_und_abschaltungen_stehen_in_den_berichten` (nur mit den Berichten neben dem Demo-Ordner, sonst übersprungen) |
 | Jeder der 4 800 Läufe gleich den Rohdaten der Bestätigung; G1 bis G5 aus den Rohdaten neu gerechnet | `tests/test_kontrolle_zahlen.py` (alle Tests, ohne die Rohdaten übersprungen) |
 | Eigene Formeln der Umstapeldauer, Wahl der Container, Gegenproben | `tests/test_oracle_kai_gesamt.py` (alle Tests) |
-| Die README nennt das Repository ohne Link und keine Live-Adresse dieser Demo | `test_readme_nennt_das_repository_ohne_link_und_ohne_live_adresse` |
+| Die README nennt das Repository ohne Link und keine Live-Adresse dieser Demo (Repository angelegt, App noch nicht deployt) | `test_readme_nennt_das_repository_ohne_link_und_ohne_live_adresse` |
 | Die README behauptet nichts über Prüfungen, die nicht gelaufen sind | `test_readme_behauptet_nichts_ueber_nicht_gelaufene_pruefungen` |
 | Abgrenzung zu den Nachbardemos | `test_abgrenzung_nennt_die_nachbarn` |
 | Der Hinweis im PDF-Bericht nennt Lager, Lkw und Zug | `test_pdf_hinweis_nennt_lager_lkw_und_zug` |
